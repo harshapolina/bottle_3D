@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "jeUZVzfjDSeCZnPy4V9xR"
+uri = "file://artifacts/lagunitas/public/bottle.png"
+type = "image"
+title = "Amber beer bottle white label"
+
+[[generated]]
+id = "lxFhXhUG96dYTcMKC7ZNB"
+uri = "file://artifacts/lagunitas/public/can-12oz.png"
+type = "image"
+title = "White aluminum can IPA label"
+
+[[generated]]
+id = "Lk4B7ndb78H-pg5GFWVC1"
+uri = "file://artifacts/lagunitas/public/can-19oz.png"
+type = "image"
+title = "Tallboy aluminum can IPA label"
+
+[[generated]]
+id = "54Z8bma6f89jNPohOfOVo"
+uri = "file://artifacts/lagunitas/public/tap-handle.png"
+type = "image"
+title = "Black wooden tap handle"
+
+[[generated]]
+id = "jAWizZ8TzWKzvhJqLJClj"
+uri = "file://artifacts/lagunitas/public/pint-glass.png"
+type = "image"
+title = "Pint glass amber beer foam"
+
+[[generated]]
+id = "VGFmwYXfBdiQsYgdioRWF"
+uri = "file://artifacts/lagunitas/public/splatter-red-1.png"
+type = "image"
+title = "Red ink splatter shape"
+
+[[generated]]
+id = "gB42mCNKcQYIHwCTbK_Bc"
+uri = "file://artifacts/lagunitas/public/splatter-red-2.png"
+type = "image"
+title = "Red ink splatter shape alternate"
+
+[[generated]]
+id = "3_xvCiNMlSMDTZtcdMZMV"
+uri = "file://artifacts/lagunitas/public/splatter-black.png"
+type = "image"
+title = "Black ink splatter shape"
+
+[[generated]]
+id = "eiKpe35fITSmDHUrvVyMn"
+uri = "file://artifacts/lagunitas/public/ramen.png"
+type = "image"
+title = "Ramen bowl with IPA bottle"
+
+[[generated]]
+id = "ddsBwC88-ezWPDl5W0qr_"
+uri = "file://artifacts/lagunitas/public/brewmaster.png"
+type = "image"
+title = "Brewmaster portrait"

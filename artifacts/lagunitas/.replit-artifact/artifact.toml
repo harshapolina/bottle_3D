@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Lagunitas IPA"
+version = "1.0.0"
+id = "artifacts/lagunitas"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25658
+
+[services.development]
+run = "pnpm --filter @workspace/lagunitas run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/lagunitas", "run", "build" ]
+publicDir = "artifacts/lagunitas/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25658"
+BASE_PATH = "/"
