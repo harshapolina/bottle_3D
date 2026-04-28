@@ -42,18 +42,21 @@ export default function Home() {
     "20vh", // sec2: lower-right corner area
     "0vh", // sec3: center between MOUTH/FEELS
     "0vh", // sec4: center with splatters
-    "30vh", // sec5: drop out
-    "60vh",
-    "60vh",
+    "120vh", // sec5: completely off-screen so it doesn't ghost the lineup
+    "120vh",
+    "120vh",
   ]);
 
   const bottleScale = useTransform(smooth, stops, [
-    1, 0.95, 0.85, 1.05, 1.0, 0.6, 0.4, 0.4,
+    1, 0.95, 0.85, 1.05, 1.0, 0.5, 0.4, 0.4,
   ]);
 
-  const bottleOpacity = useTransform(smooth, stops, [
-    1, 1, 1, 1, 1, 0.4, 0, 0,
-  ]);
+  // Fully invisible by section 5 (YEAR ROUND) so it doesn't overlap products.
+  const bottleOpacity = useTransform(
+    scrollYProgress,
+    [0, 0.42, 0.5, 0.55, 1],
+    [1, 1, 0.6, 0, 0],
+  );
 
   const bottleRotate = useTransform(smooth, stops, [
     0, -2, 4, 0, -1, 8, 12, 12,
